@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Courses - Smart Education</title>
+    <a href="index.html">Home</a>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<script>
+function enrollCourse(courseName) {
+    alert("You have successfully enrolled in " + courseName + "!");
+}
+</script>
+<header>
+    <h1>Smart Education</h1>
+    <nav>
+       <a href="index.html">Home</a>
+        <a href="courses.html">Courses</a>
+        <a href="students.html">Students</a>
+        <a href="teachers.html">Teachers</a>
+        <a href="attendance.html">Attendance</a>
+        <a href="assignments.html">Assignments</a>
+        <a href="results.html">Results</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html">Logout</a>
+    </nav>
+</header>
+
+<h2 align="center">Available Courses</h2>
+
+<div class="dashboard">
+
+    <div class="card">
+        <h2>HTML</h2>
+        <p>Duration: 30 Days</p>
+        <button>Enroll</button>
+        <button onclick="startLearning()">Learn</button>
+    </div>
+    <div class="card">
+        <h2>CSS</h2>
+        <p>Duration: 25 Days</p>
+        <button onclick="enrollCourse(this)">Enroll</button>
+       <button onclick="startLearning()">Learn</button>
+    </div>
+
+    <div class="card">
+        <h2>JavaScript</h2>
+        <p>Duration: 45 Days</p>
+        <button onclick="enrollCourse(this)">Enroll</button>
+        <button onclick="startLearning()">Learn</button>
+    </div>
+
+    <div class="card">
+        <h2>Python</h2>
+        <p>Duration: 60 Days</p>
+        <button onclick="enrollCourse(this)">Enroll</button>
+        <button onclick="startLearning()">Learn</button>
+       
+    </div>
+
+</div>
+
+</body>
+</html>
